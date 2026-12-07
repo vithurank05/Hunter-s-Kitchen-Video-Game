@@ -1,0 +1,10 @@
+# CP4 SNACK BANDIT - editable without editing Odin code. Restart to apply.
+# AI uses 1D SEEK/ARRIVE steering on a countertop above customers.
+patrol_speed=105
+chase_speed=190
+retreat_speed=250
+scan_seconds=4
+sabotage_seconds=2.8
+patience_damage_per_second=7
+stun_seconds=1.5
+shoo_range=155

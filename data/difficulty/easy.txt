@@ -1,0 +1,14 @@
+# CP5 EASY — edit values, save, restart the existing compiled CampusCafe.exe.
+# No source changes or recompilation required for balance tuning.
+customer_patience=52
+patience_decay=6
+spawn_interval=13
+spawn_acceleration=2
+second_order_phase=0.55
+third_order_phase=0.83
+bandit_enabled=0
+bandit_scan_seconds=6
+bandit_damage_per_second=0
+
+# Final completion target: number of correct orders per minute.
+goal_per_minute=2.5

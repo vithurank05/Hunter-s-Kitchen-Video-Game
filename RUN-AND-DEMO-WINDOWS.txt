@@ -1,0 +1,118 @@
+CAMPUS CAFE - WINDOWS RUN AND DEMONSTRATION GUIDE
+
+Developer: Vithuran Kankatharan
+CSCI 4160U - Game Development
+
+========================================================
+RUN THE COMPILED RELEASE
+========================================================
+
+1. Extract CampusCafe-Windows-x64.zip.
+2. Open the extracted folder.
+3. Double-click PLAY.cmd.
+
+No Odin installation is required for the compiled game.
+
+========================================================
+RUN FROM SOURCE
+========================================================
+
+Install Odin and open PowerShell in the project root.
+
+Run:
+
+odin run src
+
+Alternatively, double-click RUN-GAME.cmd.
+
+========================================================
+AUTOMATED TESTING
+========================================================
+
+Run:
+
+odin test src -define:ODIN_TEST_THREADS=1
+
+Final recorded result:
+
+20/20 automated tests passed.
+
+========================================================
+BUILD WINDOWS RELEASE
+========================================================
+
+Run:
+
+.\BUILD-AND-TEST.cmd
+
+Or:
+
+powershell -ExecutionPolicy Bypass -File .\tools\build_release.ps1
+
+Generated release:
+
+dist/CampusCafe-Windows-x64.zip
+
+========================================================
+GAME CONTROLS
+========================================================
+
+ENTER        Start full ten-minute shift
+D            Start four-minute demo
+1 / 2 / 3    Select difficulty or food
+H            Open controls guide
+LEFT/RIGHT   Select student
+TAB          Cycle students
+UP/DOWN      Adjust price
+SPACE        Serve order
+C            Clear tray and price
+F            Defend against raccoon
+P / ESC      Pause or resume
+T            Return to title from pause/results
+I            Replay introduction on title/results
+M            Mute or unmute audio
+F12          Capture gameplay screenshot
+
+Mouse controls are also supported.
+
+========================================================
+FINAL DIFFICULTY VALUES
+========================================================
+
+Easy:
+Customer patience = 52
+Spawn interval = 13
+Raccoon = Disabled
+
+Medium:
+Customer patience = 40
+Spawn interval = 10
+Raccoon = Enabled
+
+Hard:
+Customer patience = 36
+Spawn interval = 8
+Raccoon = Enabled
+
+Difficulty settings are located in data/difficulty/.
+
+Save configuration changes and restart the executable
+to apply them without recompiling.
+
+Restore the final values after temporary demonstrations.
+
+========================================================
+PRESENTATION VIDEOS
+========================================================
+
+Gameplay demonstration:
+presentation/Campus-Cafe-Gameplay-Demo.mp4
+
+Technical presentation:
+presentation/Campus-Cafe-Technical-Presentation.mp4
+
+Gameplay trailer:
+store/trailer.mp4
+
+Additional information is available in README.md
+and docs/FINAL-DEMO.md.

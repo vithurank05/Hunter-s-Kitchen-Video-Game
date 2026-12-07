@@ -1,0 +1,30 @@
+# Compiled game and build artifacts
+CampusCafe.exe
+*.pdb
+*.obj
+*.o
+
+# Generated release directories
+release-stage/
+dist/
+
+# Temporary gameplay captures
+capture_*.png
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Credentials and environment files
+.env
+.env.*
+*.key
+*.pem
+
+# Temporary editor files
+*.tmp
+*.bak
+
+# Original unedited presentation recording
+presentation/Campus Cafe 2026-12-07 14-43-37.mp4

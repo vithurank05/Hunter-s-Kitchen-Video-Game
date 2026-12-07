@@ -1,0 +1,11 @@
+# CP5 HARD — edit values, save, restart the existing compiled CampusCafe.exe.
+# No source changes or recompilation required for balance tuning.
+customer_patience=32
+patience_decay=18
+spawn_interval=8
+spawn_acceleration=5
+second_order_phase=0.25
+third_order_phase=0.58
+bandit_enabled=1
+bandit_scan_seconds=3
+bandit_damage_per_second=9

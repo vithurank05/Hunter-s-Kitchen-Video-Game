@@ -1,0 +1,118 @@
+========================================================
+                   CAMPUS CAFE
+              FINAL BOSS SUBMISSION
+========================================================
+
+Developer: Vithuran Kankatharan
+Course: CSCI 4160U - Game Development
+Ontario Tech University
+Fall 2026
+
+========================================================
+1. PLAY THE GAME
+========================================================
+
+Option A - Compiled Windows release:
+
+Extract CampusCafe-Windows-x64.zip and double-click
+PLAY.cmd.
+
+Odin is not required to play the compiled release.
+
+Option B - Run from source:
+
+Install Odin and double-click RUN-GAME.cmd.
+
+Alternatively, open PowerShell in the project root:
+
+odin run src
+
+========================================================
+2. BUILD AND TEST
+========================================================
+
+Double-click BUILD-AND-TEST.cmd.
+
+Alternatively, run:
+
+.\BUILD-AND-TEST.cmd
+
+The final project successfully compiled on December 7,
+2026, and passed all 20 automated tests.
+
+Successful external Windows computer testing was also
+confirmed by the developer.
+
+Generated release files are stored in the dist folder.
+
+========================================================
+3. GAMEPLAY
+========================================================
+
+Select Easy, Medium or Hard difficulty.
+
+ENTER - Start a full ten-minute shift.
+D     - Start a four-minute demo.
+H     - Open the controls guide.
+M     - Mute or unmute audio.
+
+Prepare food orders, calculate prices, and serve
+customers before their patience expires.
+
+Defend customers against the raccoon in Medium and Hard.
+
+See README.md for all keyboard and mouse controls.
+
+========================================================
+4. DOCUMENTATION
+========================================================
+
+README.md
+ATTRIBUTION.md
+docs/gdd.md
+docs/architecture.svg
+docs/playtest.md
+docs/postmortem.md
+docs/FINAL-VERIFICATION.md
+docs/evidence/FINAL-RUN-RECORD.md
+
+========================================================
+5. GAMEPLAY TRAILER AND SCREENSHOTS
+========================================================
+
+Trailer:
+store/trailer.mp4
+
+Screenshots:
+store/screenshots/
+
+The trailer lasts 67 seconds.
+Five gameplay screenshots are formatted at 1920 x 1080.
+
+========================================================
+6. FINAL BOSS PRESENTATION
+========================================================
+
+Gameplay demonstration:
+presentation/Campus-Cafe-Gameplay-Demo.mp4
+
+Technical presentation:
+presentation/Campus-Cafe-Technical-Presentation.mp4
+
+See docs/FINAL-DEMO.md for presentation details.
+
+========================================================
+7. GITHUB REPOSITORY
+========================================================
+
+https://github.com/vithurank05/Hunter-s-Kitchen-Video-Game
+
+See SUBMIT.md for final publication and release steps.
+
+========================================================
+
+Prepare the orders.
+Beat the rush.
+Protect your cafe.
+
+========================================================

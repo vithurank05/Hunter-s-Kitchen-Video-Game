@@ -1,0 +1,11 @@
+# CP4 baseline values recovered from the prior source (before CP5 tuning).
+# This document is a historical reference; the live game reads data/difficulty/*.txt.
+customer_patience=34
+patience_decay=14
+spawn_interval=9
+spawn_acceleration=5
+second_order_phase=0.33
+third_order_phase=0.66
+bandit_enabled=1
+bandit_scan_seconds=4
+bandit_damage_per_second=7

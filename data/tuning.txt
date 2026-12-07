@@ -1,0 +1,5 @@
+# CP3: change values, save, restart with odin run src; NO code edits needed.
+customer_patience=34
+patience_decay=14
+shift_seconds=600
+demo_seconds=240

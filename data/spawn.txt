@@ -1,0 +1,5 @@
+# CP3: spawn schedule/order difficulty external to the Odin source.
+spawn_interval=9
+spawn_acceleration=5
+second_order_phase=0.33
+third_order_phase=0.66
